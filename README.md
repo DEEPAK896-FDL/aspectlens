@@ -40,14 +40,15 @@ AspectLens collects customer reviews by product and category and uses Google Gem
 
 ## Screenshots
 
-> Screenshots will be added to `./docs/screenshots/` (`dashboard.png`, `heatmap.png`, `summary.png`, `login.png`).
+| Dashboard Overview | Aspect Sentiment Heatmap |
+| --- | --- |
+| ![Dashboard overview](./docs/screenshots/dashboard.png) | ![Aspect sentiment heatmap](./docs/screenshots/heatmap.png) |
+| *Filter bar, sentiment breakdown, feedback form, and paginated feedback list.* | *CSS Grid heatmap with cell intensity proportional to aspect mention share.* |
 
-| View | Planned File | Description |
-| --- | --- | --- |
-| Dashboard Overview | `./docs/screenshots/dashboard.png` | Filter bar, sentiment breakdown, feedback form, and paginated feedback list. |
-| Aspect Sentiment Heatmap | `./docs/screenshots/heatmap.png` | CSS Grid heatmap with cell intensity proportional to aspect mention share. |
-| AI Issue Summary | `./docs/screenshots/summary.png` | On-demand synthesis of up to 30 recent issue strings. |
-| Login & Register | `./docs/screenshots/login.png` | Single-page authentication toggle for Login and Register. |
+| AI Issue Summary | Login & Register |
+| --- | --- |
+| ![AI issue summary](./docs/screenshots/summary.png) | ![Login and register page](./docs/screenshots/login.png) |
+| *On-demand synthesis of up to 30 recent issue strings.* | *Single-page authentication toggle for Login and Register.* |
 
 ## Live Demo
 
